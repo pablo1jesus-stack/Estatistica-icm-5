@@ -23,24 +23,24 @@ export const Report: React.FC<ReportProps> = ({ counts }) => {
   return (
     <div className="grid grid-cols-3 gap-3 mb-6">
       {/* KPI Cards */}
-      <div className="bg-white p-3 rounded-xl shadow-sm border border-slate-200 flex flex-col items-center justify-center">
+      <div className="bg-slate-900/60 backdrop-blur-sm p-3 rounded-xl shadow-lg border border-slate-800 flex flex-col items-center justify-center">
         <div className="flex items-center gap-1.5 mb-1 text-slate-400">
           <UserCheck size={14} />
           <span className="text-[10px] uppercase font-bold tracking-wider">Membros</span>
         </div>
-        <span className="text-2xl font-bold text-slate-700">{totalMembers}</span>
+        <span className="text-2xl font-bold text-slate-100">{totalMembers}</span>
       </div>
 
-      <div className="bg-white p-3 rounded-xl shadow-sm border border-slate-200 flex flex-col items-center justify-center relative overflow-hidden">
+      <div className="bg-slate-900/60 backdrop-blur-sm p-3 rounded-xl shadow-lg border border-slate-800 flex flex-col items-center justify-center relative overflow-hidden">
         <div className="absolute top-0 right-0 w-8 h-8 bg-yellow-400/10 rounded-bl-xl"></div>
-        <div className="flex items-center gap-1.5 mb-1 text-yellow-600">
+        <div className="flex items-center gap-1.5 mb-1 text-yellow-400">
           <UserPlus size={14} />
           <span className="text-[10px] uppercase font-bold tracking-wider">Visitantes</span>
         </div>
-        <span className="text-2xl font-bold text-yellow-600">{totalGuests}</span>
+        <span className="text-2xl font-bold text-yellow-400">{totalGuests}</span>
       </div>
 
-      <div className="bg-gradient-to-br from-azul-700 to-azul-900 p-3 rounded-xl shadow-md border border-azul-950 flex flex-col items-center justify-center text-white">
+      <div className="bg-gradient-to-br from-azul-700 to-azul-900 p-3 rounded-xl shadow-lg border border-azul-950/50 flex flex-col items-center justify-center text-white">
         <div className="flex items-center gap-1.5 mb-1 text-azul-200">
           <Users size={14} />
           <span className="text-[10px] uppercase font-bold tracking-wider">Total</span>
